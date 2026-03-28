@@ -1,8 +1,8 @@
 import { defineTool } from "mcp-tanstack-start";
 import type { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
-import { getNextDepartures } from "@/services/star-api";
-import { logToolCall } from "@/services/logger";
+import { getNextDepartures } from "../../services/star-api.js";
+import { logToolCall } from "../../services/logger.js";
 
 const TOOL_NAME = "next_departures";
 const TOOL_DESCRIPTION =

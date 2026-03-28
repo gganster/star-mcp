@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { mcp } from "@/mcp/server";
+import { mcp } from "../../mcp/server.js";
 
 export const Route = createFileRoute("/api/mcp")({
   server: {
